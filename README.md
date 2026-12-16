@@ -1,33 +1,21 @@
-<div align="center">
+<img src="banner.png" width="100%" alt="banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=D6409F&center=true&vCenter=true&repeat=false&width=520&lines=%E2%9C%A7+WELCOME+TO+MY+CORNER+%E2%9C%A7" alt="WELCOME TO MY CORNER" />
+<h3 align="center">👩‍💻 Sobre mim</h3>
 
-<img src="https://img.shields.io/badge/%E2%9C%A7%20Status-estudando%20TI-D6409F?style=flat-square&labelColor=000000" />
-<img src="https://img.shields.io/badge/%E2%9C%A7%20Foco-infra%20%26%20cloud-D6409F?style=flat-square&labelColor=000000" />
-<img src="https://img.shields.io/badge/%E2%9C%A7%20Meta-certifica%C3%A7%C3%A3o%20AWS-D6409F?style=flat-square&labelColor=000000" />
+Oi! Eu sou a **Clara**, de Araraquara (SP). Estou começando minha jornada em **TI**, com foco em **infraestrutura**. Gosto de entender como as coisas funcionam por dentro e estou aprendendo um pouco a cada dia.
 
-</div>
+<p align="center">
+🔧 <b><i>Apaixonada por hardware</i></b><br>
+🗄️ <b><i>Curiosa sobre servidores e cloud</i></b><br>
+🎯 <b><i>Próxima meta: certificação AWS</i></b><br>
+✨ <b><i>somewhere im happy</i></b>
+</p>
 
-```
-   .------------------------.     .--------.
-   |  .------------------.  |     |  ____  |
-   |  |                  |  |     | |____| |
-   |  |  oi, eu sou a    |  |     | |____| |
-   |  |  clara <3        |  |     |        |
-   |  |  > _             |  |     |   ()   |
-   |  '------------------'  |     |        |
-   '-----------..-----------'     |  ::::  |
-           ____||____             |  ::::  |
-          [__________]            '--------'
+<h3 align="center">💻 Tecnologias</h3>
 
-+------------------------------------------------+
-|                                                |
-|  oi! eu sou a Clara (she/her)                  |
-|  começando minha jornada em TI                 |
-|                                                |
-|  * explorando : hardware, servidores e cloud   |
-|  * vibe       : somewhere im happy             |
-|  * de         : Araraquara, SP                 |
-|                                                |
-+------------------------------------------------+
-```
+<p align="center">
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</p>
