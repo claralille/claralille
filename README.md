@@ -1,4 +1,4 @@
-<img src="banner.png" width="100%" alt="banner" />
+<img src="f0f916f0b9ba29cd55fb5a67692e19c0.jpg" width="100%" alt="banner" />
 
 <h3 align="center">👩‍💻 Sobre mim</h3>
 
